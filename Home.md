@@ -15,17 +15,29 @@ Collaboration: Based on the key topics above, Chalmers, Ericsson and Bluetest to
  RF hardware design and measurements
 
  Antennas: theory, design, measurement and characterization
+
  Modelling and linearization of power amplifiers
+
  Statistical signal processing and communication
+
  Multi-antenna beamforming
+
  Implementation of access networks
+
 In order to succeed with the project, we will need to develop and assemble techniques from all the above areas of expertise. We will need
  Accurate measurements of extremely wideband amplifiers
+
 3 Beamforming in a modern base station implies operating many antennas in sync, so that the combined signal from many antennas can reach the users phase-coherently. Such operation focus electromagnetic power towards points of interest instead of spreading power in all directions. Also nonlinear distortion can be focused in particular directions, albeit not necessarily the same directions as the useful signal.
 Illustration of spatial distribu-tion of signal and distortion at the output of a 100-antenna base station. Blue is desired signal (directed to 4 users) and red is nonlinear distortion, which is notably spatially shaped.
+
  Circuit-level modelling of power amplifiers
+
  Algorithms for linearization of a multi-antenna transmitter
+
  Low-complex algorithms for wideband (or concurrent multiband) linearization
+
  Over-the-air measurements of RF signals and distortion
+
 Key results from earlier projects will be used, and adapted to the current application. Unique knowledge for this application have to be developed, and we will need entirely new models, algo-rithms, and understanding.
+
 Summary: The structural constraints imposed by the basic amplifier models, the wideband-but-sparse system model, and by the spatial shaping of distortion, can be capitalized upon to design fundamental linearization algorithms able to overcome the complexity difficulties. We show how in the project implementation section.
